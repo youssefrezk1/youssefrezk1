@@ -1,33 +1,15 @@
-# Youssef Rezk Safia
+# 💫 About Me:
+I’m Youssef Rezk Safia, a final-year Computer Science and Engineering student at the German University in Cairo, graduating in June 2027. My main interests are AI and DevOps, with project experience in AI agents, retrieval-augmented generation (RAG), machine learning and full-stack development.<br><br>🔭 I’m currently working on projects involving AI applications, full-stack development and deployment automation.<br>👯 I’m looking to collaborate on AI agents, RAG applications and projects that bring software development and DevOps together.<br>🤝 I’m looking for help with evaluating AI systems, improving system design and building reliable software delivery workflows.<br>🌱 I’m deepening my knowledge of AI agents, RAG architectures and DevOps practices.<br>💬 Ask me about my projects, machine learning, full-stack development, CI/CD, Docker, Kubernetes and Terraform.<br>⚡ Fun fact: I built an AI system for my bachelor’s thesis that plays American Checkers and explains its decisions.
 
-**AI agents, retrieval-augmented generation and DevOps**
 
-I am a final-year Computer Science and Engineering student at the German University in Cairo (GUC), graduating in June 2027. My main interests are building reliable AI systems and the infrastructure that supports them, with additional experience in machine learning, full-stack development and data engineering.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/youssef-rezk-r1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:youssefrezk012@gmail.com) 
 
-[LinkedIn](https://www.linkedin.com/in/youssef-rezk-r1) · [Email](mailto:youssefrezk012@gmail.com)
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=youssefrezk1&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=youssefrezk1&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=youssefrezk1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## Selected projects
-
-| Project | What it explores |
-| --- | --- |
-| [Neuro-Symbolic Checkers AI](https://github.com/youssefrezk1/Checkers) | Individual bachelor thesis combining LLMs, LangGraph agents and symbolic validation for legal moves and grounded decision explanations. **Grade: A+.** |
-| [Flame in Freefall](https://github.com/Bodda59/Ignis_9th_NASA_Space_App_Cairo_Hackathon) | NASA microgravity combustion research dashboard with hybrid search, RAG and source-cited explanations. **NASA Space Apps Cairo local winner with Team Ignis 9th.** |
-| [EventSync DevOps](https://github.com/youssefrezk1/EventSync-DevOps) | Containerised services on Amazon EKS, Terraform infrastructure, GitHub Actions deployment through OIDC and Elastic Stack logging. |
-| [Formula 1 Podium Prediction](https://github.com/Bodda59/ACL_Project) | Historical race data, feature engineering and comparisons of logistic regression, random forests and neural networks, with SHAP and LIME explanations. |
-| [University Event Management Platform](https://github.com/Advanced-Computer-Lab-2025/EventSync) | MERN application with role-based access, Stripe payments, vendor management, QR attendance and real-time notifications. |
-
-## Technical toolkit
-
-- **AI and machine learning:** Python, LLM integration, AI agents, RAG, LangGraph, Pydantic, model evaluation and explainability.
-- **DevOps and cloud:** AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Jenkins, Git and Linux.
-- **Observability:** Filebeat, Logstash, Elasticsearch, Kibana, Prometheus and Grafana.
-- **Full-stack and data:** JavaScript/TypeScript, React, Next.js, Node.js, Express.js, SQL, MongoDB and MySQL.
-- **Additional programming and automation:** Java, C/C++ and UiPath.
-
-## Background
-
-- **Education:** Computer Science and Engineering, Faculty of Media Engineering and Technology, GUC.
-- **Internships:** DevOps and Information Security at eFinance Investment Group; RPA & AI at Raya Information Technology.
-- **Training:** DevOps, SRE & Cloud Engineer Career Path, CLS Learning Solutions — 140+ hours.
-
-I am interested in early-career opportunities and collaboration in AI and DevOps.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
